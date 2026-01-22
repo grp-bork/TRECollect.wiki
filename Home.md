@@ -50,6 +50,44 @@ When you open the app, you see the **Home Page**. This is your main workspace sh
 - **"Upload All"** button - uploads all finished sites to the cloud
 - Menu icon (☰) in the top right - opens Settings
 
+**Visual Example:**
+```
+┌─────────────────────────────────────┐
+│  TRECollect                   [☰]  │
+├─────────────────────────────────────┤
+│  Create New Site                    │
+│  ┌───────────────────────────────┐  │
+│  │ Site name...                  │  │
+│  └───────────────────────────────┘  │
+│  ┌──────────────┐                   │
+│  │ Create Site  │                   │
+│  └──────────────┘                   │
+│                                     │
+│  Ongoing Sites                      │
+│  ┌─────────────────────────────────┐│
+│  │ 📍 Site_2024_001                ││
+│  │    Status: Ongoing              ││
+│  │    [Upload]                     ││
+│  └─────────────────────────────────┘│
+│  ┌─────────────────────────────────┐│
+│  │ 📍 Site_2024_002                ││
+│  │    Status: Ongoing              ││
+│  │    [Upload]                     ││
+│  └─────────────────────────────────┘│
+│                                     │
+│  Finished Sites                     │
+│  ┌─────────────────────────────────┐│
+│  │ ✓ Site_2024_003                 ││
+│  │    Status: Finished             ││
+│  │    [Upload]                     ││
+│  └─────────────────────────────────┘│
+│                                     │
+│  ┌─────────────────────────────────┐│
+│  │      Upload All                 ││
+│  └─────────────────────────────────┘│
+└─────────────────────────────────────┘
+```
+
 **What you can do:**
 - Create a new sampling site by typing a name and tapping "Create Site"
 - Tap on any site to open it and view or edit its forms
@@ -68,6 +106,38 @@ When you tap on a site (either ongoing or finished), you see the **Site Detail P
   - **Empty checkbox** = Not started
   - **Draft** badge = Partially filled, saved as draft
   - **Ticked checkbox** = Completed and submitted
+- For dynamic forms (forms that can have multiple instances), an **"Add"** button appears below each group of instances
+
+**Visual Example:**
+```
+┌─────────────────────────────────────┐
+│  Site: Site_2024_001          [⚙️]  │
+├─────────────────────────────────────┤
+│  Location & Site Setup              │
+│  ┌─────────────────────────────────┐│
+│  │ ☐ Site Location Form            ││
+│  │    Not started                  ││
+│  └─────────────────────────────────┘│
+│  ┌─────────────────────────────────┐│
+│  │ ☑ GPS Coordinates               ││
+│  │    ✓ Submitted                  ││
+│  └─────────────────────────────────┘│
+│                                     │
+│  Soil Core Sampling                 │
+│  ┌─────────────────────────────────┐│
+│  │ Sample #1                       ││
+│  │ ☑ Depth: 0-10cm                 ││
+│  │ ☐ Depth: 10-20cm                ││
+│  └─────────────────────────────────┘│
+│  ┌─────────────────────────────────┐│
+│  │ [+ Add Sample]                  ││
+│  └─────────────────────────────────┘│
+│                                     │
+│  ┌───────────┐  ┌───────────┐       │
+│  │Rename Site│  │Submit Site│       │
+│  └───────────┘  └───────────┘       │
+└─────────────────────────────────────┘
+```
 
 **What you can do:**
 - Tap any form to open and fill it out
@@ -84,6 +154,58 @@ When you tap on a site (either ongoing or finished), you see the **Site Detail P
 
 When you tap on a form from the Site Detail Page, you open the **Form Editing Page** to fill out the logsheet.
 
+**Visual Example - Form with Various Field Types:**
+```
+┌─────────────────────────────────────┐
+│  ← Site Location Form               │
+├─────────────────────────────────────┤
+│  Site Location Form                 │
+│  Enter location details             │
+├─────────────────────────────────────┤
+│  Site Name *                        │
+│  ┌───────────────────────────────┐  │
+│  │ Site_2024_001                 │  │
+│  └───────────────────────────────┘  │
+│                                     │
+│  Date *                             │
+│  ┌───────────────────────────────┐  │
+│  │ 2024-03-15        [📅]        │  │
+│  └───────────────────────────────┘  │
+│                                     │
+│  Weather Conditions                 │
+│  ┌───────────────────────────────┐  │
+│  │ ☀️ Sunny  ☁️ Cloudy  🌧️ Rain  │  │
+│  │    (tap to select)            │  │
+│  └───────────────────────────────┘  │
+│                                     │
+│  [✓] Site is accessible             │
+│                                     │
+│  Soil Type                          │
+│  ┌─────┐ ┌─────┐ ┌─────┐            │
+│  │ [📷]│ │ [📷]│ │ [📷]│            │
+│  │Sand │ │Clay │ │Loam │            │
+│  └─────┘ └─────┘ └─────┘            │
+│                                     │
+│  Depth Measurements                 │
+│  ┌──────────┬──────────┬──────────┐ │
+│  │          │ Depth    │ Temp     │ │
+│  ├──────────┼──────────┼──────────┤ │
+│  │ 0-10cm   │ 10       │ 22.5     │ │
+│  ├──────────┼──────────┼──────────┤ │
+│  │ 10-20cm  │ 20       │ 21.0     │ │
+│  └──────────┴──────────┴──────────┘ │
+│                                     │
+│  GPS Location *                     │
+│  ┌───────────────────────────────┐  │
+│  │ [Get GPS Location]            │  │
+│  └───────────────────────────────┘  │
+│                                     │
+│  ┌──────────┐  ┌──────────┐         │
+│  │Save Draft│  │  Submit  │         │
+│  └──────────┘  └──────────┘         │
+└─────────────────────────────────────┘
+```
+
 **What you see:**
 - The form name and description at the top
 - All the fields you need to fill out, such as:
@@ -92,28 +214,97 @@ When you tap on a form from the Site Detail Page, you open the **Form Editing Pa
   - **Date/Time pickers** - Select dates and times
   - **Dropdown menus** - Choose from predefined options (e.g., land use type, soil classification)
   - **Multi-select** - Choose multiple options from a list (e.g., soil texture types)
+  - **Image-based selects** - Choose from options displayed as images (single or multiple selection)
+  - **Checkbox** - Simple yes/no or true/false selection
   - **GPS location** - Button to capture or select GPS coordinates
   - **Photo** - Button to take pictures
-  - **Tables** - Fill in rows and columns of data (e.g., depth layers with measurements)
+  - **Barcode scanner** - Scan barcodes or QR codes
+  - **Tables** - Fill in rows and columns of data (can have text, number, or checkbox cells)
+  - **Dynamic fields** - Repeatable groups of fields (e.g., multiple samples with the same fields)
 - **Save Draft** button - Saves your progress without submitting
 - **Submit** button - Finalizes the form (you can't edit it after submitting, unless the site is still ongoing)
 
+**Visual Example:**
+```
+┌─────────────────────────────────────┐
+│  Site Location Form                 │
+│  Enter location details below       │
+├─────────────────────────────────────┤
+│  Site Name *                        │
+│  ┌───────────────────────────────┐  │
+│  │ Site_2024_001                 │  │
+│  └───────────────────────────────┘  │
+│                                     │
+│  Date *                             │
+│  ┌───────────────────────────────┐  │
+│  │ 2024-03-15                    │  │
+│  └───────────────────────────────┘  │
+│                                     │
+│  Weather Conditions                 │
+│  ┌───────────────────────────────┐  │
+│  │ ☀️ Sunny  ☁️ Cloudy  🌧️ Rain  │  │
+│  └───────────────────────────────┘  │
+│                                     │
+│  [✓] Site is accessible             │
+│                                     │
+│  GPS Location *                     │
+│  ┌───────────────────────────────┐  │
+│  │ [Get GPS Location]            │  │
+│  └───────────────────────────────┘  │
+│                                     │
+│  ┌──────────┐  ┌──────────┐         │
+│  │Save Draft│  │  Submit  │         │
+│  └──────────┘  └──────────┘         │
+└─────────────────────────────────────┘
+```
+
 **What you can do:**
 - Fill out all the required fields (marked with *)
+- Some fields may have **default values** that are automatically filled when you first open the form
 - Tap **GPS** buttons to:
   - Get your current location automatically, or
   - Select a location on a map
 - Tap **Photo** buttons to take pictures with your device camera
+- For **image-based selects**, tap on the image options to select them
+- For **dynamic fields**, tap **"Add"** to create additional instances (e.g., multiple samples)
+- For **tables**, fill in cells - some tables may have checkboxes instead of text fields
 - Save your work as a draft and come back later
 - Submit the form when complete
 
 **Note:** Once a site is marked as "Finished", all forms become read-only (you can view but not edit them).
+
+**Default Values and Prefills:**
+- Some fields may be pre-filled with default values when you first open a new form
+- These defaults are set in the form configuration
+- Prefills from team configuration take priority over default values
+- Default values are only applied to new forms, not to drafts or already submitted forms
 
 ---
 
 ### 4. GPS Location Picker
 
 When you tap a GPS field in a form, you open the **GPS Location Picker**.
+
+**Visual Example:**
+```
+┌─────────────────────────────────────┐
+│  ← Select GPS Location              │
+├─────────────────────────────────────┤
+│                                     │
+│         [Interactive Map]           │
+│                                     │
+│            📍                       │
+│         (marker)                    │
+│                                     │
+│  ┌───────────────────────────────┐  │
+│  │ Get Current Location          │  │
+│  └───────────────────────────────┘  │
+│                                     │
+│  ┌───────────────────────────────┐  │
+│  │ Use Selected Location         │  │
+│  └───────────────────────────────┘  │
+└─────────────────────────────────────┘
+```
 
 **What you see:**
 - An interactive map (OpenStreetMap)
@@ -133,6 +324,40 @@ When you tap a GPS field in a form, you open the **GPS Location Picker**.
 ### 5. Settings Page
 
 The **Settings Page** is where you configure the app.
+
+**Visual Example:**
+```
+┌─────────────────────────────────────┐
+│  ← Settings                         │
+├─────────────────────────────────────┤
+│  Team Selection                     │
+│  ┌───────────────────────────────┐  │
+│  │ LSI                    [▼]    │  │
+│  └───────────────────────────────┘  │
+│                                     │
+│  Subteam Selection                  │
+│  ┌───────────────────────────────┐  │
+│  │ Soil                   [▼]    │  │
+│  └───────────────────────────────┘  │
+│                                     │
+│  Output Folder                      │
+│  Current: /storage/TREC_logsheets/  │
+│  ┌───────────────────────────────┐  │
+│  │ Select Output Folder          │  │
+│  └───────────────────────────────┘  │
+│                                     │
+│  ┌───────────────────────────────┐  │
+│  │ Offline Maps                  │  │
+│  └───────────────────────────────┘  │
+│                                     │
+│  ┌───────────────────────────────┐  │
+│  │ View Logs                     │  │
+│  └───────────────────────────────┘  │
+│                                     │
+│  App UUID:                          │
+│  abc123-def456-ghi789               │
+└─────────────────────────────────────┘
+```
 
 **What you see:**
 - **Team Selection** - Dropdown to choose LSI or AML (and subteam for LSI)
@@ -183,7 +408,9 @@ Accessible from Settings, the **Offline Maps Page** helps you prepare for field 
 
 3. **Filling Out Forms:**
    - Tap on any form 
-   - Fill out the all fields
+   - Some fields may be pre-filled with default values
+   - Fill out all required fields (marked with *)
+   - For dynamic forms, tap **"Add"** to create additional instances
    - Tap **"Save Draft"** if you want to continue later, or **"Submit"** if complete
    - Return to the Site Detail Page and fill out other forms as needed
 
@@ -218,6 +445,34 @@ The app automatically shows you the right forms based on your team selection.
 ### Draft vs. Submitted Forms
 - **Draft**: You've started filling out a form but haven't finalized it. You can edit it later.
 - **Submitted**: The form is complete and locked. You can view it but not edit it (unless the site is still ongoing).
+
+### Dynamic Forms
+Some forms can have multiple instances (e.g., multiple soil samples, multiple measurements):
+- Each instance appears as a separate card
+- An **"Add"** button appears below the group of instances
+- The add button is disabled if any instance is empty (not saved as draft or submitted)
+- You can delete individual instances using the delete button on each card
+- Instances are automatically numbered (e.g., "Sample #1", "Sample #2")
+
+### Field Types
+The app supports various field types:
+- **Text** - Single-line text input
+- **Textarea** - Multi-line text input
+- **Number** - Numeric input (text field with number keyboard)
+- **Date** - Date picker (can have default value of "now" for current date)
+- **Time** - Time picker (can have default value of "now" for current time)
+- **Select** - Single choice from dropdown (can have default value)
+- **Multiselect** - Multiple choices from list (can have default values)
+- **Select Image** - Single choice from image options
+- **Multiselect Image** - Multiple choices from image options
+- **Checkbox** - True/false selection (can have default value of "true" or "false")
+- **GPS** - Location picker with map
+- **Photo** - Camera capture
+- **Barcode** - Barcode/QR code scanner
+- **Table** - Grid of cells (can have text, number, or boolean/checkbox cells)
+- **Dynamic** - Repeatable group of sub-fields
+- **Section** - Header/divider (display only)
+- **Image Display** - Display image (read-only)
 
 ### Mandatory Forms
 Some forms are marked as "mandatory" - you must complete and submit these before you can finalize a site. The app will tell you which mandatory forms are missing.
