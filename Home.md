@@ -21,17 +21,17 @@ The app is specifically designed for two research teams:
 
 Before you can start collecting data, you need to configure the app once. This is done through the **Settings** page.
 
-### Step 1: Select Your Team
+### Step 1: Choose Where to Save Your Data
+1. In Settings, tap **"Select Output Folder"**
+2. Choose a location on your device
+3. The app will automatically create a folder structure: `TREC_logsheets/[Your Team]/[Your Subteam]/`
+
+### Step 2: Select Your Team
 1. Open the app and tap the menu (☰) icon in the top right
 2. Select **Settings**
 3. Choose your team from the dropdown:
    - If you're **LSI**, also select your subteam (Soil, Sediment, or Shoreline)
    - If you're **AML**, no subteam selection is needed
-
-### Step 2: Choose Where to Save Your Data
-1. In Settings, tap **"Select Output Folder"**
-2. Choose a location on your device
-3. The app will automatically create a folder structure: `TREC_logsheets/[Your Team]/[Your Subteam]/`
 
 **Note:** You must complete Steps 1 and 2 before you can create any sampling sites.
 
