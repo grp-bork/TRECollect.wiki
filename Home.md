@@ -19,7 +19,7 @@ The app is specifically designed for two research teams:
 
 ## Getting Started: Initial Setup
 
-Before you can start collecting data, you need to configure the app once. This is done through the **Settings** page.
+Details on app installation are described in a separate [page](https://github.com/grp-bork/TRECollect/wiki/Installation). Before you can start collecting data, you need to configure the app once. This is done through the **Settings** page.
 
 ### Step 1: Choose Where to Save Your Data
 1. In Settings, tap **"Select Output Folder"**
