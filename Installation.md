@@ -17,3 +17,7 @@
     b) Before selecting sampling team, click on `Update logsheets`. Wait for a minute, this will download all existing logsheets and required images etc. Then select the team above (choose `AML` and then `LSI` to refresh the list for the first time) and then select your subteam (`soil`, `sediment`, `shoreline`). 
 
 Setup is finished.
+
+# Re-installation
+
+Currently re-installing the up does not work. You have to uninstall the old version and then install the new one.
