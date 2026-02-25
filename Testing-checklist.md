@@ -16,7 +16,7 @@ Use this list when testing the app. Focus on edge cases and scenarios that often
 
 ---
 
-## Finalize site & upload
+## Site
 
 - **Finalize then watch main list**  
   Finalize a site from site detail → you are sent to main page. While staying on the main list, wait for the upload to finish.  
@@ -42,9 +42,13 @@ Use this list when testing the app. Focus on edge cases and scenarios that often
   Tap upload on a site that is already uploaded.  
   **Expect:** Re-upload warning/confirmation; after confirming, upload runs and checkbox stays ticked.
 
+- **Dynamic forms**  
+  Create multiple instances a dynamic form, try combinations of drafts and submitted forms, delete them in various order.  
+  **Expect:** Smooth removal of selected instance, option to add instance only when all are saved.
+
 ---
 
-## Forms – draft vs. submit & already submitted
+## Forms
 
 - **Save draft, then submit later**  
   Open a form, fill some fields, tap “Save draft”, leave and come back. Fill in the rest of the form, then tap “Submit”.  
@@ -61,6 +65,10 @@ Use this list when testing the app. Focus on edge cases and scenarios that often
 - **Clear form on submitted form**  
   On an already submitted form, use “Clear” (if available).  
   **Expect:** Behaviour is consistent (e.g. warning that data will be lost); no corrupt state between draft/submitted.
+
+- **Dynamic widget fields**  
+  Create multiple instances a dynamic widget, delete them in various order, test mandatory fields behaviour.  
+  **Expect:** Smooth removal of selected instance, submission allowed when at least one instance has all mandatory fields filled.
 
 ---
 
@@ -113,6 +121,10 @@ Use this list when testing the app. Focus on edge cases and scenarios that often
 - **Use app fully offline**  
   Turn off network. Create site, fill forms, finalize.  
   **Expect:** All local actions work; upload fails with clear message; data is stored locally.
+
+- **Offline maps**  
+  Download several offline regions, delete some of them, try to use a GPS widget offline, compare areas with and without downloaded region.  
+  **Expect:** Can fully access downloaded areas, the rest should be pixelated when zooming in.
 
 - **Go online and upload after offline finalize**  
   After finalizing offline, turn network on and use “Upload” for that site (or Upload all).  
