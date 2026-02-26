@@ -141,14 +141,3 @@ Use this list when testing the app. Focus on edge cases and scenarios that often
 - **Many finished sites + Upload all**  
   Have 5+ finished sites, tap “Upload all”.  
   **Expect:** All upload; progress or toasts indicate progress; final state (checkboxes) correct; no crash or hang.
-
----
-
-## Quick smoke (minimal pass)
-
-If time is short, at least run:
-
-1. Finalize a site → confirm redirect to main page and checkbox ticks when upload completes.
-2. Save draft → leave → return → submit form.
-3. Create site with empty name → expect error.
-4. Change team in Settings → return to main list → list matches new team.
