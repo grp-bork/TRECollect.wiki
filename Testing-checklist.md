@@ -2,6 +2,8 @@
 
 Use this list when testing the app. Focus on edge cases and scenarios that often break.
 
+**Assume nothing works. Be surprised when it does !**
+
 ---
 
 ## Configuration & first run
