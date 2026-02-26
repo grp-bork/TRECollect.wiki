@@ -27,7 +27,7 @@ Use this list when testing the app. Focus on edge cases and scenarios that often
   **Expect:** Upload fails with a clear message and the checkbox is not ticked.
 
 - **Upload a site manually**  
-  Turn ob Wi-Fi connection, then manually upload a site by pressing the respective upload button.
+  Turn on Wi-Fi connection, then manually upload a site by pressing the respective upload button.
   **Expect:** Toasts show “Upload successful” and the checkbox is ticked.
 
 - **Finalize then leave immediately**  
