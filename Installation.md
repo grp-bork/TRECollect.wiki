@@ -1,4 +1,4 @@
-1. From the tablet, visit [this webpage](https://oc.embl.de/index.php/s/VfXdki61GkT9p3I/download) to automatically download installation file.
+1. From the tablet, visit [this webpage](https://oc.embl.de/index.php/s/KAX9A5DxY1XjH1I/download) to automatically download installation file.
 2. Go to `My Files` app (files browser), locate the downloaded files folder and click on the downloaded `.apk` file.
 3. It will ask you to Install the app. Here are few things that might happened, depending on the device:
     
