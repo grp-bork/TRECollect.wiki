@@ -20,4 +20,4 @@ Setup is finished.
 
 # Re-installation
 
-Currently re-installing the up does not work. You have to uninstall the old version and then install the new one.
+Download a new version from the link above and install it. You will be prompted to update the app.
