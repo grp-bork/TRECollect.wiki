@@ -1,0 +1,1 @@
+An overview [web page](https://swifter.embl.de/~trojak/TRECollect/TRECollect-status.html) can be used to see current status of latest sampling sites.  
